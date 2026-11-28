@@ -2,7 +2,7 @@
 
 An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][upstream]. Ghost follows your mouse, types along with you, and naps beside a little white cat named YN. You can also switch to König, a golden puppy who wags his tail, sneaks biscuits, and offers you one.
 
-[Download](#download) · [Installation](#installation) · [Switch to English](#switch-to-english) · [Previews](#previews)
+[Download](#download) · [Installation](#installation) · [Previews](#previews)
 
 ## Download
 
@@ -12,7 +12,7 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | Windows | [**Download CODCat for Windows**][windows] | Windows 10 or 11 · x64 |
 | König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
 
-Ghost and YN are included on both platforms. König is built into the Windows app and is available as a separate skin on Mac.
+These builds start in English. Ghost and YN are included on both platforms. König is built into the Windows app and is available as a separate skin on Mac.
 
 ## Installation
 
@@ -30,13 +30,7 @@ If macOS shows an alert when you first open the app, see [Apple’s guide to ope
 2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost and König.
 3. To upgrade, quit CODCat from the tray and replace the old executable with the one from the latest ZIP.
 
-## Switch to English
-
-The current Mac and Windows builds start in Simplified Chinese on a fresh install. CODCat remembers the language you choose in its own settings.
-
-1. Right-click the pet or open the CODCat icon menu. Choose **设置…** (Settings).
-2. Open **系统** (System), then find **语言 / Language**.
-3. Choose **English**.
+If Windows 11 Smart App Control blocks the current Windows executable, see [Microsoft’s Smart App Control FAQ][smart-app-control]. This executable has no trusted Windows code signature.
 
 ## What's new in v1.1.2
 
@@ -62,9 +56,10 @@ Keegan, Krueger, Zimo, and Nikto are in development.
 
 CODCat is a free, unofficial fan project. The character artwork is for non-commercial use.
 
-[macos]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-macOS-universal.zip
-[windows]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-Windows-x64.zip
-[konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Konig.codcatskin
+[macos]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/CODCat-macOS-universal.zip
+[windows]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/CODCat-Windows-x64.zip
+[konig]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/Konig.codcatskin
 [apple]: https://support.apple.com/en-us/102445
 [alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
 [upstream]: https://github.com/chanke17/KuroCat
+[smart-app-control]: https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
