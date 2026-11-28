@@ -1,0 +1,70 @@
+# CODCat
+
+An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][upstream]. Ghost follows your mouse, types along with you, and naps beside a little white cat named YN. You can also switch to König, a golden puppy who wags his tail, sneaks biscuits, and offers you one.
+
+[Download](#download) · [Installation](#installation) · [Switch to English](#switch-to-english) · [Previews](#previews)
+
+## Download
+
+| Platform | File | Requirements |
+| --- | --- | --- |
+| Mac | [**Download CODCat for Mac**][macos] | macOS 11 or later · Apple Silicon and Intel |
+| Windows | [**Download CODCat for Windows**][windows] | Windows 10 or 11 · x64 |
+| König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
+
+Ghost and YN are included on both platforms. König is built into the Windows app and is available as a separate skin on Mac.
+
+## Installation
+
+### Mac
+
+1. Unzip the download and move `CODCat.app` to **Applications**. If you are upgrading, quit the older copy first.
+2. For typing reactions in other apps, enable CODCat under **System Settings → Privacy & Security → Input Monitoring**. On older macOS releases, look in **System Preferences → Security & Privacy → Privacy**.
+3. To add König, open CODCat once, then double-click `Konig.codcatskin`. Use **Cat Skin** in the CODCat menu to switch characters.
+
+If macOS shows an alert when you first open the app, see [Apple’s guide to opening downloaded apps][apple].
+
+### Windows
+
+1. Unzip the entire download and double-click `CODCat.exe`.
+2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost and König.
+3. To upgrade, quit CODCat from the tray and replace the old executable with the one from the latest ZIP.
+
+## Switch to English
+
+The current Mac and Windows builds start in Simplified Chinese on a fresh install. CODCat remembers the language you choose in its own settings.
+
+1. Right-click the pet or open the CODCat icon menu. Choose **设置…** (Settings).
+2. Open **系统** (System), then find **语言 / Language**.
+3. Choose **English**.
+
+## What's new in v1.1.2
+
+- **Mac:** Right-click Ghost, choose **Get Ghost McDonald’s Fries**, and drag a fry to his mouth.
+- **Windows:** Improved how the animation is paced during frequent keyboard and mouse input.
+
+## Previews
+
+| Ghost gets grumpy when you type fast | Ghost hangs on to his keyboard and mouse |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/rapid-typing.gif" width="310" alt="Ghost gets grumpy when you type fast"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/picked-up-and-shaken.gif" width="310" alt="Ghost grips his keyboard and mouse"> |
+| **Pet König for flowers and hearts** | **König offers you a biscuit** |
+| <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="Flowers and hearts appear as König is petted"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König perks up and offers a biscuit"> |
+
+Keegan, Krueger, Zimo, and Nikto are in development.
+
+## Credits
+
+- **Erha Chaiqian Dui Daduizhang (二哈拆迁队大队长)** on Xiaohongshu, for the Ghost cat design and permission to use it.
+- **Mengxiang Shi Shui Dao Ziran Xing (梦想是睡到自然醒)** on Xiaohongshu, for the König puppy design and permission to use it.
+- **Alba Qianqian (Alba浅浅)** for the [original Windows Ghost pet][alba], which we used as a reference.
+- **chanke17** for [KuroCat][upstream].
+
+CODCat is a free, unofficial fan project. The character artwork is for non-commercial use.
+
+[macos]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-macOS-universal.zip
+[windows]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-Windows-x64.zip
+[konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Konig.codcatskin
+[apple]: https://support.apple.com/en-us/102445
+[alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
+[upstream]: https://github.com/chanke17/KuroCat
