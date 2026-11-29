@@ -11,6 +11,7 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | Mac | [**Download CODCat for Mac**][macos] | macOS 11 or later · Apple Silicon and Intel |
 | Windows | [**Download CODCat for Windows**][windows] | Windows 10 or 11 · x64 |
 | König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
+| Krueger skin for Mac | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
 
 These builds start in English. Ghost and YN are included on both platforms. König is built into the Windows app and is available as a separate skin on Mac.
 
@@ -20,7 +21,7 @@ These builds start in English. Ghost and YN are included on both platforms. Kön
 
 1. Unzip the download and move `CODCat.app` to **Applications**. If you are upgrading, quit the older copy first.
 2. For typing reactions in other apps, enable CODCat under **System Settings → Privacy & Security → Input Monitoring**. On older macOS releases, look in **System Preferences → Security & Privacy → Privacy**.
-3. To add König, open CODCat once, then double-click `Konig.codcatskin`. Use **Cat Skin** in the CODCat menu to switch characters.
+3. To add König or Krueger, open CODCat once, then double-click the downloaded `.codcatskin` file. Use **Cat Skin** in the CODCat menu to switch characters.
 
 If macOS shows an alert when you first open the app, see [Apple’s guide to opening downloaded apps][apple].
 
@@ -46,7 +47,7 @@ If Windows 11 Smart App Control blocks the current Windows executable, see [Micr
 | **Pet König for flowers and hearts** | **König offers you a biscuit** |
 | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="Flowers and hearts appear as König is petted"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König perks up and offers a biscuit"> |
 
-Keegan, Krueger, Zimo, and Nikto are in development.
+Keegan, Zimo, and Nikto are in development.
 
 ## Credits
 
@@ -64,3 +65,4 @@ CODCat is a free, unofficial fan project. The character artwork is for non-comme
 [alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
 [upstream]: https://github.com/chanke17/KuroCat
 [smart-app-control]: https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
+[krueger]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/Krueger.codcatskin
