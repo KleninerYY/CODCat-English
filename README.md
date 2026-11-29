@@ -11,9 +11,9 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | Mac | [**Download CODCat for Mac**][macos] | macOS 11 or later · Apple Silicon and Intel |
 | Windows | [**Download CODCat for Windows**][windows] | Windows 10 or 11 · x64 |
 | König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
-| Krueger skin for Mac | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
+| Krueger skin for Mac (also built into Windows v1.1.7) | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
 
-These builds start in English. Ghost and YN are included on both platforms. König is built into the Windows app and is available as a separate skin on Mac.
+These builds start in English. Ghost and YN are included on both platforms. König and Krueger are built into the Windows v1.1.7 app and are available as separate skins on Mac.
 
 ## Installation
 
@@ -28,12 +28,16 @@ If macOS shows an alert when you first open the app, see [Apple’s guide to ope
 ### Windows
 
 1. Unzip the entire download and double-click `CODCat.exe`.
-2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost and König.
+2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost, König, and Krueger.
 3. To upgrade, quit CODCat from the tray and replace the old executable with the one from the latest ZIP.
 
 If Windows 11 Smart App Control blocks the current Windows executable, see [Microsoft’s Smart App Control FAQ][smart-app-control]. This executable has no trusted Windows code signature.
 
-## What's new in v1.1.6
+## What's new
+
+- **Windows v1.1.7:** Krueger is built in. Open **Cat Skin** from the context menu to switch.
+
+### v1.1.6
 
 - **Mac and Windows:** Right-click the pet for quick access to typing sound and opacity. Open **Check for Updates** for the GitHub and Quark Drive download links.
 - **Windows:** Updated dragging and the resize controls for Ghost and König.
