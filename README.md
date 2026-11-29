@@ -32,10 +32,11 @@ If macOS shows an alert when you first open the app, see [Apple’s guide to ope
 
 If Windows 11 Smart App Control blocks the current Windows executable, see [Microsoft’s Smart App Control FAQ][smart-app-control]. This executable has no trusted Windows code signature.
 
-## What's new in v1.1.2
+## What's new in v1.1.6
 
-- **Mac:** Right-click Ghost, choose **Get Ghost McDonald’s Fries**, and drag a fry to his mouth.
-- **Windows:** Improved how the animation is paced during frequent keyboard and mouse input.
+- **Mac and Windows:** Right-click the pet for quick access to typing sound and opacity. Open **Check for Updates** for the GitHub and Quark Drive download links.
+- **Windows:** Updated dragging and the resize controls for Ghost and König.
+- **Mac:** You can still right-click Ghost and choose **Get Ghost McDonald’s Fries** to feed him.
 
 ## Previews
 
