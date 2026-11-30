@@ -14,6 +14,8 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | Krueger skin for Mac (built into Windows) | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
 | Keegan skin for Mac (built into Windows) | [**Download the Keegan skin**][keegan] | CODCat v1.1.10 or later |
 
+**v1.1.11 sound fix** — Skin-switch greetings now use Ghost’s reference recording, Krueger’s softer snake hiss, and König’s puppy whine.
+
 **New in v1.1.10** — Keegan comes with dark, show-eyes, and snow-white goggles. All four pets greet each other when you switch between their skins.
 
 These builds start in English. Ghost and YN are included on both platforms. König, Krueger, and Keegan are built into Windows and available as separate skins on Mac.
