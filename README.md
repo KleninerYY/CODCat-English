@@ -13,6 +13,8 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
 | Krueger skin for Mac (also built into Windows v1.1.7) | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
 
+**New in v1.1.9** — Ghost, König, and Krueger greet each other when you switch skins. Mac users need the updated app and can keep their existing skins.
+
 These builds start in English. Ghost and YN are included on both platforms. König and Krueger are built into the Windows v1.1.7 app and are available as separate skins on Mac.
 
 ## Installation
