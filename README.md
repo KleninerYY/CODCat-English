@@ -59,11 +59,34 @@ If Windows 11 Smart App Control blocks the current Windows executable, see [Micr
 
 ## Previews
 
+### Ghost
+
 | Ghost gets grumpy when you type fast | Ghost hangs on to his keyboard and mouse |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/rapid-typing.gif" width="310" alt="Ghost gets grumpy when you type fast"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/picked-up-and-shaken.gif" width="310" alt="Ghost grips his keyboard and mouse"> |
-| **Pet König for flowers and hearts** | **König offers you a biscuit** |
+### Krueger
+
+| Typing, then a quick rest | Patching up his gear |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-typing-and-rest.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-typing-and-rest.gif" width="310" alt="Krueger types and then settles down by his keyboard"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-cross-patch.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-cross-patch.gif" width="310" alt="Krueger puts a cross-shaped patch on his protective gear"></a> |
+
+### Keegan
+
+| Wiping fog off his goggles | Warming his paws on his tail |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-goggle-wipe.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-goggle-wipe.gif" width="310" alt="Keegan raises a paw to wipe fog off his goggles"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-tail-warmth.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-tail-warmth.gif" width="310" alt="Keegan lifts his front paws and wraps his fluffy tail under them"></a> |
+
+### König
+
+| Pet König for flowers and hearts | König offers you a biscuit |
+| --- | --- |
 | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="Flowers and hearts appear as König is petted"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König perks up and offers a biscuit"> |
+
+### Nikto
+
+| Shaking off the snow | Sticky honey paws |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-shakes-off-snow.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-shakes-off-snow.gif" width="310" alt="Snow lands on Nikto's head and he shakes it off"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-honey.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-honey.gif" width="310" alt="Golden strands of honey stick to Nikto's bear paw"></a> |
 
 Zimo is in development.
 
