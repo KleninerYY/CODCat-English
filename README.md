@@ -13,12 +13,15 @@ An unofficial Call of Duty desktop pet for Mac and Windows, based on [KuroCat][u
 | König skin for Mac | [**Download the König skin**][konig] | CODCat v1.1.0 or later |
 | Krueger skin for Mac (built into Windows) | [**Download the Krueger skin**][krueger] | CODCat v1.1.6 or later |
 | Keegan skin for Mac (built into Windows) | [**Download the Keegan skin**][keegan] | CODCat v1.1.10 or later |
+| Nikto skin for Mac (built into Windows) | [**Download the Nikto skin**][nikto] | CODCat v1.1.15 or later |
+
+**New in v1.1.15** — Nikto joins the lineup, with snow, honey, paw pads, and a nap with YN. All five pets can greet each other when you switch skins. You can toggle **Character Dialogue** in the context menu.
 
 **v1.1.11 sound fix** — Skin-switch greetings now use Ghost’s reference recording, Krueger’s softer snake hiss, and König’s puppy whine.
 
 **New in v1.1.10** — Keegan comes with dark, show-eyes, and snow-white goggles. All four pets greet each other when you switch between their skins.
 
-These builds start in English. Ghost and YN are included on both platforms. König, Krueger, and Keegan are built into Windows and available as separate skins on Mac.
+These builds start in English. Ghost and YN are included on both platforms. König, Krueger, Keegan, and Nikto are built into Windows and available as separate skins on Mac.
 
 ## Installation
 
@@ -26,14 +29,14 @@ These builds start in English. Ghost and YN are included on both platforms. Kön
 
 1. Unzip the download and move `CODCat.app` to **Applications**. If you are upgrading, quit the older copy first.
 2. For typing reactions in other apps, enable CODCat under **System Settings → Privacy & Security → Input Monitoring**. On older macOS releases, look in **System Preferences → Security & Privacy → Privacy**.
-3. To add König, Krueger, or Keegan, open CODCat once, then double-click the downloaded `.codcatskin` file. Use **Cat Skin** in the CODCat menu to switch characters.
+3. To add König, Krueger, Keegan, or Nikto, open CODCat once, then double-click the downloaded `.codcatskin` file. Use **Cat Skin** in the CODCat menu to switch characters.
 
 If macOS shows an alert when you first open the app, see [Apple’s guide to opening downloaded apps][apple].
 
 ### Windows
 
 1. Unzip the entire download and double-click `CODCat.exe`.
-2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost, König, Krueger, and Keegan.
+2. Right-click the pet or use the CODCat tray icon. Open **Cat Skin** to switch between Ghost, König, Krueger, Keegan, and Nikto.
 3. To upgrade, quit CODCat from the tray and replace the old executable with the one from the latest ZIP.
 
 If Windows 11 Smart App Control blocks the current Windows executable, see [Microsoft’s Smart App Control FAQ][smart-app-control]. This executable has no trusted Windows code signature.
@@ -62,12 +65,13 @@ If Windows 11 Smart App Control blocks the current Windows executable, see [Micr
 | **Pet König for flowers and hearts** | **König offers you a biscuit** |
 | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="Flowers and hearts appear as König is petted"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König perks up and offers a biscuit"> |
 
-Keegan, Zimo, and Nikto are in development.
+Zimo is in development.
 
 ## Credits
 
 - **Erha Chaiqian Dui Daduizhang (二哈拆迁队大队长)** on Xiaohongshu, for the Ghost cat design and permission to use it.
 - **Mengxiang Shi Shui Dao Ziran Xing (梦想是睡到自然醒)** on Xiaohongshu, for the König puppy design and permission to use it.
+- **洗涡轮去了** on Xiaohongshu, for the Nikto bear design and permission to use it.
 - **Alba Qianqian (Alba浅浅)** for the [original Windows Ghost pet][alba], which we used as a reference.
 - **chanke17** for [KuroCat][upstream].
 
@@ -82,3 +86,4 @@ CODCat is a free, unofficial fan project. The character artwork is for non-comme
 [smart-app-control]: https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
 [krueger]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/Krueger.codcatskin
 [keegan]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/Keegan.codcatskin
+[nikto]: https://github.com/KleninerYY/CODCat-English/releases/latest/download/Nikto.codcatskin
